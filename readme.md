@@ -19,10 +19,12 @@ df = pd.DataFrame(data)
 print("=== Original Dataset ===")
 print(df)
 
+# Slice Operation
 slice_df = df[df['Semester'] == 'Sem1']
 print("\n=== Slice Operation (Semester = Sem1) ===")
 print(slice_df)
 
+# Dice Operation
 dice_df = df[(df['Department'] == 'CS') & (df['Subject'] == 'AI')]
 print("\n=== Dice Operation (Department = CS & Subject = AI) ===")
 print(dice_df)
