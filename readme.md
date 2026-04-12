@@ -1,5 +1,11 @@
-# Practical 5
+# Practical 5: Slice and Dice Operations in Python
+
+## Aim
 Perform slice and dice operations on a dataset.
+
+## Requirements
+- Python 3.x
+- pandas library
 
 ## Code
 
@@ -29,3 +35,6 @@ dice_df = df[(df['Department'] == 'CS') & (df['Subject'] == 'AI')]
 print("\n=== Dice Operation (Department = CS & Subject = AI) ===")
 print(dice_df)
 ```
+
+## Conclusion
+Successfully performed slice operation (filtering data by single dimension - Semester) and dice operation (filtering data by multiple dimensions - Department and Subject) on the dataset.
